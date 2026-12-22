@@ -1,76 +1,69 @@
 # Hi 👋 I'm Mukund R S
 
-> Full Stack Software Engineer | Java • Spring Boot • Angular | Building scalable enterprise applications
+> Full Stack Software Engineer | Java • Spring Boot • Python • FastAPI • Angular | Building scalable enterprise applications
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mukund-9652&style=flat-square" alt="Profile Views"/>
 </p>
 
+[Portfolio](https://mukundrs.netlify.app) • [LinkedIn](https://linkedin.com/in/mukundrs) • [Email](mailto:mukund.rs.2001@gmail.com)
+
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer with **2.8+ years** of professional experience
-- 🚀 Building enterprise-grade web applications using **Java, Spring Boot, Angular & SQL**
-- 🌱 Currently expanding my expertise in **AWS, Docker, Kubernetes, Kafka & Microservices**
-- 🎯 Interested in **Backend Engineering, Full Stack Development and Cloud Technologies**
+- 💼 Software Engineer at **e-Cargoware**, with **3+ years** of professional experience
+- 🚀 Building multi-tenant enterprise SaaS used by **20+ customers** and **100+ daily users**, with **Java, Spring Boot, Python, FastAPI, Angular & PostgreSQL**
+- 🔐 Currently building depth in **application security**
+- 🌱 Also learning **AWS, Kafka & GitHub Actions**
 - 🌍 Open to international opportunities and visa-sponsored roles
+
+---
+
+## 🚀 Featured Work
+
+These are professional projects, so the source code is private.
+
+- **User activity monitoring application:** built end to end with a FastAPI backend, Angular 20 dashboard and PostgreSQL. It has real-time WebSocket updates and OpenID Connect single sign-on, and runs on Kubernetes on Google Cloud.
+- **Spring Boot to FastAPI migration:** moved a production backend to Python at full functional parity, using async request handling, SQLAlchemy and Alembic.
+- **Outlook and Gmail add-ins:** turn inbound email into structured application records through the Microsoft Graph and Gmail APIs.
+- **Mobile app releases:** extended a Flutter app and published it to Google Play and the Apple App Store for 3 major clients.
 
 ---
 
 ## 🛠 Tech Stack
 
-### Languages
+**Languages**
 
-![Java](https://skillicons.dev/icons?i=java)
-![Python](https://skillicons.dev/icons?i=python)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![TypeScript](https://skillicons.dev/icons?i=ts)
+![Java, Python, TypeScript, JavaScript](https://skillicons.dev/icons?i=java,python,ts,js)
 
-### Backend
+**Backend**
 
-![Spring](https://skillicons.dev/icons?i=spring)
-![Hibernate](https://skillicons.dev/icons?i=hibernate)
-![Django](https://skillicons.dev/icons?i=django)
+![Spring, Hibernate, FastAPI, Django](https://skillicons.dev/icons?i=spring,hibernate,fastapi,django)
 
-### Frontend
+**Frontend and mobile**
 
-![Angular](https://skillicons.dev/icons?i=angular)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+![Angular, React, Flutter, HTML, CSS, Bootstrap](https://skillicons.dev/icons?i=angular,react,flutter,html,css,bootstrap)
 
-### Database
+**Databases**
 
-![MySQL](https://skillicons.dev/icons?i=mysql)
+![PostgreSQL, MySQL](https://skillicons.dev/icons?i=postgres,mysql)
 
-### Currently Learning
+**Cloud and DevOps**
 
-![AWS](https://skillicons.dev/icons?i=aws)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Kubernetes](https://skillicons.dev/icons?i=kubernetes)
-![Kafka](https://skillicons.dev/icons?i=kafka)
-![GitHub Actions](https://skillicons.dev/icons?i=githubactions)
+![Google Cloud, Kubernetes, Docker](https://skillicons.dev/icons?i=gcp,kubernetes,docker)
+
+**Currently learning**
+
+![AWS, Kafka, GitHub Actions](https://skillicons.dev/icons?i=aws,kafka,githubactions)
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Achievements
 
-> Coming soon...
-
-- Enterprise Java Applications
-- Spring Boot REST APIs
-- Full Stack Angular Applications
-- Cloud-native Projects
-- AI-powered Experiments
-
----
-
-## 📫 Connect with Me
-
-- 🌐 Portfolio: https://mukundrs.netlify.app
-- 💼 LinkedIn: https://linkedin.com/in/mukundrs
-- 📧 Email: mukundravisankaran2001@gmail.com
+- **Winner, Smart India Hackathon 2022**, for a fog prediction system addressing flight and transport safety
+- **Best Employee Award 2021** for web development, Softrate India
+- **Google certifications:** Foundations of Cybersecurity (2025) and Foundations of Data Science (2024)
 
 ---
 
