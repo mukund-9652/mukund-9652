@@ -12,7 +12,8 @@
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer at **e-Cargoware**, with **3+ years** of professional experience
+- 💼 Senior Software Engineer at **e-Cargoware**, with **3+ years** of professional experience
+- 📌 Since June 2026: built a user activity monitoring application, improved the document processing AI for a customer, and resolved client issues
 - 🚀 Building multi-tenant enterprise SaaS used by **20+ customers** and **100+ daily users**, with **Java, Spring Boot, Python, FastAPI, Angular & PostgreSQL**
 - 🔐 Currently building depth in **application security**
 - 🌱 Also learning **AWS, Kafka & GitHub Actions**
